@@ -1,5 +1,5 @@
 <p align="center">
-  Cybersecurity Analyst Jr  <b>Governança, Riscos e Conformidade (GRC)</b> em Cybersecurity 🛡️
+  Cybersecurity Analyst Jr com foco em <b>Governança, Riscos e Conformidade (GRC)</b> 
 </p>
 
 ---
