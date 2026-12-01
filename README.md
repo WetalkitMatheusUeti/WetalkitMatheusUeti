@@ -1,16 +1,32 @@
 <p align="center">
-  Desenvolvedor Fullstack em transição para <b>Cybersecurity</b> 🛡️
+  Desenvolvedor Fullstack com foco em <b>Governança, Riscos e Conformidade (GRC)</b> em Cybersecurity 🛡️
 </p>
 
 ---
 
 ## 👨‍💻 Sobre mim
 
-Meu nome é Matheus e eu estou dando meus primeiros passos na área da cybersegurança.
+Meu nome é Matheus. Sou desenvolvedor fullstack em transição para a área de **Cibersegurança**, com foco em **GRC (Governança, Riscos e Conformidade)**.
 
-Também tenho domínio de **TypeScript** e de **React Native** para aplicações mobile, usando **Expo**.
+Minha experiência com desenvolvimento me dá uma visão prática de como os sistemas são construídos, e é isso que quero levar para a gestão de riscos, a definição de controles e a adequação a normas e leis.
 
-## 🚀 Fullstack
+## 🔐 Foco em GRC
+
+- 📋 Gestão de riscos de segurança da informação
+- 📜 Políticas, normas e procedimentos de segurança
+- ⚖️ Conformidade e adequação à **LGPD**
+- 🔎 Auditoria e controles internos
+- 🏛️ Frameworks e normas: **ISO/IEC 27001**, **NIST CSF** e **CIS Controls**
+- 🕷️ **OWASP Top 10**: ligando riscos de aplicações web a controles de segurança
+
+## 🌱 Estudando atualmente
+
+- Fundamentos de segurança da informação: confidencialidade, integridade e disponibilidade
+- Análise e tratamento de riscos
+- ISO/IEC 27001 e LGPD
+- Redes, criptografia, autenticação e autorização
+
+## 🚀 Stack de desenvolvimento
 
 **Front-end**
 
@@ -42,16 +58,6 @@ Também tenho domínio de **TypeScript** e de **React Native** para aplicações
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
-## 🔐 Início em Cybersecurity
-
-Estou começando minha jornada em segurança. Foco atual:
-
-- 🧠 Fundamentos: redes, criptografia, autenticação e autorização
-- 🕷️ **OWASP Top 10**: entender e corrigir as falhas mais comuns em aplicações web
-- 🐧 Linux e linha de comando
-- 🧪 Prática em laboratórios e CTFs (TryHackMe, Hack The Box)
-- 🔎 Introdução a pentest e análise de vulnerabilidades
 
 ---
 
