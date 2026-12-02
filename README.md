@@ -4,13 +4,13 @@
 
 ---
 
-## 👨‍💻 Sobre mim
+
 
 Meu nome é Matheus. Sou desenvolvedor fullstack em transição para a área de **Cibersegurança**, com foco em **GRC (Governança, Riscos e Conformidade)**.
 
 Minha experiência com desenvolvimento me dá uma visão prática de como os sistemas são construídos, e é isso que quero levar para a gestão de riscos, a definição de controles e a adequação a normas e leis.
 
-## 🔐 Foco em GRC
+
 
 - 📋 Gestão de riscos de segurança da informação
 - 📜 Políticas, normas e procedimentos de segurança
@@ -19,14 +19,14 @@ Minha experiência com desenvolvimento me dá uma visão prática de como os sis
 - 🏛️ Frameworks e normas: **ISO/IEC 27001**, **NIST CSF** e **CIS Controls**
 - 🕷️ **OWASP Top 10**: ligando riscos de aplicações web a controles de segurança
 
-## 🌱 Estudando atualmente
+
 
 - Fundamentos de segurança da informação: confidencialidade, integridade e disponibilidade
 - Análise e tratamento de riscos
 - ISO/IEC 27001 e LGPD
 - Redes, criptografia, autenticação e autorização
 
-## 🚀 Stack de desenvolvimento
+
 
 **Front-end**
 
