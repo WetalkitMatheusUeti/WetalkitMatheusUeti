@@ -58,6 +58,4 @@ Meu nome é Matheus. Sou desenvolvedor fullstack em transição para a área de 
 
 ---
 
-<p align="center">
-  <i>"Construir é metade do trabalho. Proteger é a outra metade."</i>
-</p>
+
